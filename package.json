@@ -1,0 +1,31 @@
+{
+  "name": "cozy-match",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test.cjs",
+    "start": "expo start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@supabase/supabase-js": "2.120.0",
+    "expo": "^58.0.0",
+    "expo-asset": "~58.0.21",
+    "expo-audio": "~58.0.12",
+    "expo-crypto": "~58.0.9",
+    "expo-dev-client": "~58.0.23",
+    "expo-haptics": "~58.0.8",
+    "expo-sqlite": "~58.0.19",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-url-polyfill": "4.0.0"
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}
